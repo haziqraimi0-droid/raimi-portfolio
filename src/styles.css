@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Times New Roman", Times, serif;
-  --font-mono: "Times New Roman", Times, serif;
+  --font-sans: "DM Sans Variable", system-ui, sans-serif;
+  --font-mono: "DM Sans Variable", system-ui, sans-serif;
 }
 
 :root {
@@ -31,6 +31,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 .page-shell { max-width: 680px; }
+.resume-header h1, .section-title {
+  font-family: "Bricolage Grotesque Variable", system-ui, sans-serif;
+}
 button { cursor: pointer; }
 :where(button, a):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .muted { color: var(--muted); }
