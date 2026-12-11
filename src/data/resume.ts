@@ -97,7 +97,7 @@ export const resume: Resume = {
     {
       institution: 'Faculty of Computer Science and Information Technology, Universiti Tun Hussein Onn Malaysia',
       program: 'Bachelor of Information Technology (Honours)',
-      dates: 'Mar 2024 – Jan 2027',
+      dates: 'Sep 2024 – Jan 2027',
       location: 'Batu Pahat, Johor',
       detail: 'CGPA 3.61/4.00 · JPA Scholar',
     },
@@ -155,9 +155,9 @@ export const resume: Resume = {
     { category: 'IT Technical Support', items: ['Hardware Troubleshooting', 'Computer Maintenance', 'Technical Issue Resolution'] },
   ],
   reference: {
-    name: 'Dr. Mohd Zanes Bin Sahid',
-    role: 'Academic and Career Advisor',
-    institution: 'Faculty of Computer Science and Information Technology, Universiti Tun Hussein Onn Malaysia',
-    email: 'zanes@uthm.edu.my',
+    name: 'M Hazimin B M Sakri',
+    role: 'Manager, OE R2 Effectiveness',
+    institution: 'PETRONAS Chemicals MTBE Sdn. Bhd.',
+    email: 'hazimin_sakri@petronas.com',
   },
 }
