@@ -140,7 +140,8 @@ export function Reference() {
   return (
     <Section id="references" title="References">
       <h3>{resume.reference.name}</h3>
-      <p className="muted mt-1 text-sm leading-relaxed">{resume.reference.role}, {resume.reference.institution}</p>
+      <p className="muted mt-1 text-sm leading-relaxed">{resume.reference.role}</p>
+      <p className="muted text-sm leading-relaxed">{resume.reference.institution}</p>
       <a className="mt-1 inline-block text-sm underline" href={`mailto:${resume.reference.email}`}>{resume.reference.email}</a>
     </Section>
   )

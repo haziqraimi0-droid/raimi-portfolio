@@ -156,7 +156,7 @@ export const resume: Resume = {
   ],
   reference: {
     name: 'M Hazimin B M Sakri',
-    role: 'Manager, OE R2 Effectiveness',
+    role: 'Manager (OE R2 Effectiveness)',
     institution: 'PETRONAS Chemicals MTBE Sdn. Bhd.',
     email: 'hazimin_sakri@petronas.com',
   },
